@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élégance Clinique — Премиум косметология</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Élégance</div>
+            <div style="display: flex; align-items: center; gap: 2rem;">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#services" onclick="closeMenu()">Услуги</a></li>
+                    <li><a href="#about" onclick="closeMenu()">О клинике</a></li>
+                    <li><a href="#team" onclick="closeMenu()">Команда</a></li>
+                    <li><a href="#gallery" onclick="closeMenu()">Галерея</a></li>
+                    <li><a href="#contact" onclick="closeMenu()">Запись</a></li>
+                </ul>
+                <div class="theme-toggle" onclick="toggleTheme()">
+                    <span class="theme-toggle-icon" id="themeIcon">☀️</span>
+                    <span class="theme-toggle-text" id="themeText">Светлая</span>
+                </div>
+            </div>
+            <div class="burger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Élégance Clinique</h1>
+            <p>Премиум косметология и эстетическая медицина</p>
+            <a href="#contact" class="cta-button">Записаться</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Наши услуги</h2>
+        <p class="section-subtitle">Индивидуальный подход к вашей красоте</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>Уход за лицом</h3>
+                <p>Премиальные программы омоложения, глубокое очищение, питание и восстановление кожи с использованием эксклюзивных препаратов.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💉</div>
+                <h3>Инъекционная косметология</h3>
+                <p>Биоревитализация, мезотерапия, контурная пластика и ботулинотерапия от ведущих специалистов с многолетним опытом.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Лазерные процедуры</h3>
+                <p>Лазерное омоложение, удаление пигментации, фотоомоложение на оборудовании последнего поколения.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌟</div>
+                <h3>Эстетическая медицина</h3>
+                <p>Комплексные программы anti-age терапии, коррекция возрастных изменений и индивидуальные протоколы красоты.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💆</div>
+                <h3>SPA-уход</h3>
+                <p>Роскошные spa-ритуалы для лица и тела, массажи, обёртывания и релаксационные программы.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔬</div>
+                <h3>Аппаратная косметология</h3>
+                <p>RF-лифтинг, SMAS-лифтинг, микротоковая терапия и другие инновационные методики омоложения.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>О клинике</h2>
+                <p>Élégance Clinique — это премиум-центр эстетической медицины, где роскошь встречается с профессионализмом.</p>
+                <p>Мы создали пространство, в котором каждая деталь продумана для вашего комфорта. Наша философия — индивидуальный подход, использование только сертифицированных препаратов и передовых технологий.</p>
+                <p>Команда высококвалифицированных специалистов с международным опытом готова воплотить в жизнь ваши мечты о совершенстве.</p>
+            </div>
+            <div class="about-image">
+                Интерьер клиники
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <h2 class="section-title">Команда специалистов</h2>
+        <p class="section-subtitle">Профессионалы с мировым именем</p>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-photo"></div>
+                <h3>Екатерина Соколова</h3>
+                <p class="role">Главный врач-косметолог</p>
+                <p>Кандидат медицинских наук, 15+ лет опыта</p>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"></div>
+                <h3>Анна Петрова</h3>
+                <p class="role">Дерматолог-косметолог</p>
+                <p>Эксперт по anti-age терапии</p>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"></div>
+                <h3>Мария Волкова</h3>
+                <p class="role">Специалист по инъекциям</p>
+                <p>Сертифицированный тренер</p>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"></div>
+                <h3>Дмитрий Орлов</h3>
+                <p class="role">Пластический хирург</p>
+                <p>Член международных ассоциаций</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="gallery-content">
+            <h2 class="section-title">Галерея результатов</h2>
+            <p class="section-subtitle">До и после наших процедур</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">Результат 1<br>До / После</div>
+                <div class="gallery-item">Результат 2<br>До / После</div>
+                <div class="gallery-item">Результат 3<br>До / После</div>
+                <div class="gallery-item">Результат 4<br>До / После</div>
+                <div class="gallery-item">Результат 5<br>До / После</div>
+                <div class="gallery-item">Результат 6<br>До / После</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Запись на приём</h2>
+        <p class="section-subtitle">Начните путь к совершенству</p>
+        <div class="contact-content">
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Интересующая процедура"></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" style="width: 100%; cursor: pointer; border: none;">Отправить заявку</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Контакты</h3>
+                <p>📍 Москва, ул. Тверская, 15<br>БЦ "Элегант", 3 этаж</p>
+                <p>📞 +7 (495) 123-45-67<br>+7 (925) 987-65-43</p>
+                <p>✉️ info@elegance-clinic.ru</p>
+                <p>🕐 Ежедневно с 9:00 до 21:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Élégance Clinique</h4>
+                <p>Премиум-центр эстетической медицины и косметологии. Ваша красота — наша страсть.</p>
+                <div class="social-links">
+                    <a href="#">📷</a>
+                    <a href="#">📘</a>
+                    <a href="#">🐦</a>
+                    <a href="#">💬</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Услуги</h4>
+                <a href="#">Уход за лицом</a>
+                <a href="#">Инъекции красоты</a>
+                <a href="#">Лазерные процедуры</a>
+                <a href="#">Аппаратная косметология</a>
+            </div>
+            <div class="footer-section">
+                <h4>Информация</h4>
+                <a href="#">О клинике</a>
+                <a href="#">Наша команда</a>
+                <a href="#">Сертификаты</a>
+                <a href="#">Отзывы</a>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>Москва, ул. Тверская, 15</p>
+                <p>+7 (495) 123-45-67</p>
+                <p>info@elegance-clinic.ru</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 Élégance Clinique. Все права защищены.</p>
+        </div>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>
